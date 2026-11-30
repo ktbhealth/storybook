@@ -86,6 +86,9 @@ export const DEMOS: Record<string, ComponentType> = {
   "scroll-area": lazy(() =>
     import("./ScrollAreaDemo").then((m) => ({ default: m.ScrollAreaDemo })),
   ),
+  "searchable-select": lazy(() =>
+    import("./SearchableSelectDemo").then((m) => ({ default: m.SearchableSelectDemo })),
+  ),
   select: lazy(() => import("./SelectDemo").then((m) => ({ default: m.SelectDemo }))),
   separator: lazy(() => import("./SeparatorDemo").then((m) => ({ default: m.SeparatorDemo }))),
   sheet: lazy(() => import("./SheetDemo").then((m) => ({ default: m.SheetDemo }))),
